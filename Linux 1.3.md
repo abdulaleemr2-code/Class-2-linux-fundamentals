@@ -1,4 +1,5 @@
 **Inspect the hardware layer**
+
 lscpu | head -n 8
 
 free -h
