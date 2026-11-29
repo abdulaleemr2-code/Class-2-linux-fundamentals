@@ -1,6 +1,8 @@
 **Inspect the hardware layer**
 lscpu | head -n 8
+
 free -h
+
 lsblk | grep -v loop
 
 
